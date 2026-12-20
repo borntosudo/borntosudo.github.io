@@ -1,6 +1,6 @@
 ---
 title: "tungl: three ui questions, a phone plan, no free llms"
-date: 2026-12-20 10:00:00 -0800
+date: 2026-12-20 02:00:00 -0800
 tags: [tungl, update, wip]
 ---
 

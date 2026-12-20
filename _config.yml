@@ -1,0 +1,11 @@
+title: borntosudo
+description: everything i build, every update, everything on my mind.
+url: https://borntosudo.github.io
+timezone: America/Los_Angeles
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+  - new.ps1

@@ -9,5 +9,6 @@ i build things. this page is where all of it goes: every project, every update, 
 
 no polish, no schedule. newest first.
 
+- discord: @borntosudo
 - github: [github.com/borntosudo](https://github.com/borntosudo)
 - rss: [/feed.xml](/feed.xml)

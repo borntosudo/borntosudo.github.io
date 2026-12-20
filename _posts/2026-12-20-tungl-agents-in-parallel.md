@@ -1,6 +1,6 @@
 ---
 title: "tungl: three agents at once, two real bugs found"
-date: 2026-12-20 16:30:00 -0800
+date: 2026-12-20 15:00:00 -0800
 tags: [tungl, update, wip]
 ---
 

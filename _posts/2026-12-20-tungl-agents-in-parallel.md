@@ -8,7 +8,7 @@ earlier today the agents took turns. now they run at the same time: claude hands
 
 first parallel round, about an afternoon:
 
-- deepseek wrote 38 tests across the audit engine, the csv tools and the order pipeline. all on made-up products.
+- deepseek wrote 38 tests across the csv tools and the order pipeline. all on made-up products.
 - gemini fixed the phone layout jump on the home page, made the app icons and the share image, and added a manifest so the site can be installed on a phone's home screen.
 
 the tests found two real bugs.

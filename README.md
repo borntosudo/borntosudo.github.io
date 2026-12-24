@@ -1,6 +1,6 @@
-# borntosudo.github.io
+# bvub.github.io
 
-My log of projects, updates and ideas. Live at https://borntosudo.github.io
+My log of projects, updates and ideas. Live at https://bvub.github.io
 
 ## Post something
 
